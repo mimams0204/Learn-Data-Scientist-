@@ -3,3 +3,5 @@
 - Akan membuat atau mengedit Profile LinkID
 - Mencoba melamar ke perusahaan 
 - terus belajar data scientist
+- Belajar Mechine learning 
+- Belajar Deep Learning
